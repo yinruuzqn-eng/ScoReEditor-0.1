@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "texto-falso",
+  "version": "1.0.0",
+  "name": "Texto Falso",
+  "environment": "client",
+  "entrypoints": { "meteor": ["com.example.textofalso.Addon"] },
+  "mixins": ["texto-falso.mixins.json"],
+  "depends": { "minecraft": "1.21.1", "meteor-client": "*" }
+}
